@@ -1,4 +1,4 @@
-# Mini-Project: Intégration Web
+# tayarieya-hub.github.io
 
 A simple website made with HTML, CSS and the Bulma framework.
 
