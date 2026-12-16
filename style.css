@@ -1,0 +1,77 @@
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #70452c;
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 50%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.column h2 {
+    color: #9f6648;
+}
+
+.welcome {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.welcome h1 {
+    font-size: 55px;
+    color: #70452c;
+    font-weight: bold;
+}
+
+.welcome p {
+    font-size: 22px;
+    color: #777777;
+    margin-top: 20px;
+}
+
+
+:root {
+  --color-main: #7a2e1d;
+  --color-soft: #fbf1e6;
+}
+
+.site-nav {
+  border-bottom: 3px solid var(--color-main);
+}
+
+.site-hero {
+  background-color: var(--color-soft);
+}
+
+.profile {
+  margin: 0 auto 1rem;
+}
+
+.profile__photo {
+  height: 100%;
+  object-fit: cover;
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.menu-card .card-content {
+  flex-grow: 1;
+}
+
+.menu-card__price {
+  color: var(--color-main);
+  font-weight: bold;
+}
+
+
+
